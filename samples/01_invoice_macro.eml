@@ -1,0 +1,38 @@
+Return-Path: bounce@mailer.invoice-portal.test
+Received: from mx-edge.corp.example ([10.0.0.25]) by mx01.corp.example; Fri,
+ 27 Nov 2026 09:12:40 +0000
+Received: from mail.invoice-portal.test ([192.0.2.140]) by
+ mx-edge.corp.example; Fri, 27 Nov 2026 09:12:41 +0000
+Authentication-Results: mx01.corp.example; spf=softfail
+ smtp.mailfrom=invoice-portal.test; dkim=none; dmarc=fail
+ header.from=invoice-portal.test
+From: "Accounts Payable" <billing@invoice-portal.test>
+To: a.sharma@corp.example
+Reply-To: payments@fastpay-desk.test
+Subject: URGENT: Invoice #88421 payment overdue - final notice
+Date: Fri, 27 Nov 2026 09:12:44 +0000
+Message-ID: <01_invoice_macro@sample.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1440338622086607227=="
+
+--===============1440338622086607227==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear customer,
+
+Your payment is overdue. Please review the invoice attached and pay immediate=
+ly to avoid late fees. Enable editing and content to view the document.
+
+Accounts
+
+--===============1440338622086607227==
+Content-Type: application/vnd.ms-excel.sheet.macroEnabled.12
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_88421.pdf.xlsm"
+MIME-Version: 1.0
+
+UEsgZmljdGlvbmFsIHRyYWluaW5nIHBsYWNlaG9sZGVyIC0gbm90IGEgcmVhbCBtYWNybyBkb2N1
+bWVudA==
+
+--===============1440338622086607227==--
